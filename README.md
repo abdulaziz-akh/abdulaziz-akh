@@ -31,7 +31,7 @@
 |---|---|
 | 🏭 **MIXTRON zavod hisobot** | Income and expense accounting app for a factory: roles, per-plant expenses, Excel reports, receipts *(private)* |
 | 🚚 **SAFO bugalter** | Accounting app for a transport company *(private)* |
-| 💳 **[NFC Uzbekistan](https://github.com/xoldarabdulaziz-spec/nfc-uzbekistan-main)** | Website for my NFC business card brand |
+| 💳 **NFC Uzbekistan** | Website for my NFC business card brand *(private)* |
 
 ### 📫 Contact
 
